@@ -1,0 +1,8 @@
+- name: Deploy Flask + NGINX
+  hosts: all
+  become: yes
+  gather_facts: yes
+  roles:
+    - common
+    - app
+    - nginx
